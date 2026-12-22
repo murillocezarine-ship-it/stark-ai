@@ -7,44 +7,44 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="STARK AI">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <title>STARK AI</title>
 <style>
-:root{color-scheme:dark;--red:#ff3545;--gold:#e8b75b;--muted:#8792a1;--panel:#10131b}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 20%,#281018,#090b11 55%,#050609);color:#f5f6f8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100svh}
+:root{color-scheme:dark;--red:#ff3545;--gold:#e8b75b;--muted:#9ba4b0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 22%,#281018,#090b11 55%,#050609);color:#f5f6f8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100svh}
 .app{max-width:520px;margin:auto;min-height:100svh;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 12px)}
 header{display:flex;justify-content:space-between;align-items:center;padding:8px 4px 16px;border-bottom:1px solid #29222a}
 .brand{font-weight:800;letter-spacing:.19em;font-size:15px}.brand span{color:var(--gold)}.online{font-size:9px;letter-spacing:.16em;color:#80e0ad}.online:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#80e0ad;margin-right:7px;box-shadow:0 0 9px #80e0ad}
-.hero{text-align:center;padding:18px 0 8px}.core{width:112px;height:112px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#fff9df 0 5%,#ffd06c 10%,#ff653d 22%,#a81729 42%,#160b14 70%);box-shadow:0 0 18px #ff4b3e,0 0 48px #9d1b36;position:relative;animation:pulse 3s infinite}
+.hero{text-align:center;padding:24px 0 14px}.core{width:116px;height:116px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#fff9df 0 5%,#ffd06c 10%,#ff653d 22%,#a81729 42%,#160b14 70%);box-shadow:0 0 18px #ff4b3e,0 0 48px #9d1b36;position:relative;animation:pulse 3s infinite}
 .core:before{content:"";position:absolute;inset:-12px;border:1px solid #d9a84e;border-radius:50%;border-left-color:transparent;animation:spin 9s linear infinite}.core:after{content:"";position:absolute;inset:-21px;border:1px dashed #71303b;border-radius:50%;animation:spin 18s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{filter:brightness(1.25);transform:scale(1.03)}}
-h1{font-size:23px;letter-spacing:.22em;margin:8px 0 2px}h1 span{color:var(--gold)}.subtitle{font-size:9px;letter-spacing:.25em;color:#9ba4b0}.status{font-size:9px;color:var(--gold);letter-spacing:.18em;margin-top:9px}
-.chat{flex:1;min-height:170px;max-height:42svh;overflow:auto;padding:12px 2px;display:flex;flex-direction:column;gap:10px}
-.msg{max-width:88%;padding:11px 13px;border-radius:14px;font-size:13px;line-height:1.45;white-space:pre-wrap}.jarvis{align-self:flex-start;background:#151922;border:1px solid #37303a;border-top-left-radius:4px}.you{align-self:flex-end;background:#35121b;border:1px solid #87313d;border-top-right-radius:4px}.who{display:block;font-size:9px;letter-spacing:.15em;color:var(--gold);margin-bottom:4px}
-.note{font-size:10px;color:#85909e;text-align:center;line-height:1.45;padding:6px 8px}
-.composer{display:flex;gap:8px;align-items:center;padding:8px;border:1px solid #40303a;border-radius:17px;background:#10131beF;box-shadow:0 10px 35px #0008}
-input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;font-size:14px;padding:10px 5px}button{border:0;cursor:pointer;color:white}button:active{transform:scale(.96)}
-.mic,.send{width:43px;height:43px;border-radius:13px;background:linear-gradient(145deg,#a51e31,#41111d);border:1px solid #d45a5d;font-size:17px}.send{background:#25202a;border-color:#6b5360}
-.mic.listening{background:#d32d40;box-shadow:0 0 18px #ff3545;animation:pulse 1s infinite}
+h1{font-size:24px;letter-spacing:.22em;margin:8px 0 2px}h1 span{color:var(--gold)}.subtitle{font-size:9px;letter-spacing:.25em;color:#9ba4b0}.status{font-size:9px;color:var(--gold);letter-spacing:.18em;margin-top:12px}
+.chat{flex:1;min-height:180px;max-height:40svh;overflow:auto;padding:12px 2px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:90%;padding:11px 13px;border-radius:14px;font-size:13px;line-height:1.5;white-space:pre-wrap}.jarvis{align-self:flex-start;background:#151922;border:1px solid #37303a;border-top-left-radius:4px}.you{align-self:flex-end;background:#35121b;border:1px solid #87313d;border-top-right-radius:4px}.who{display:block;font-size:9px;letter-spacing:.15em;color:var(--gold);margin-bottom:4px}
+.note{font-size:10px;color:#85909e;text-align:center;line-height:1.5;padding:8px}
+.composer{display:flex;gap:8px;align-items:center;padding:8px;border:1px solid #40303a;border-radius:17px;background:#10131bef;box-shadow:0 10px 35px #0008}
+input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;font-size:14px;padding:10px 5px}button{border:0;cursor:pointer;color:white}.mic,.send{width:45px;height:45px;border-radius:13px;background:linear-gradient(145deg,#a51e31,#41111d);border:1px solid #d45a5d;font-size:18px}.send{background:#25202a;border-color:#6b5360}.mic.listening{background:#d32d40;box-shadow:0 0 18px #ff3545;animation:pulse 1s infinite}
+.install{margin:12px auto 0;padding:10px 15px;border:1px solid #a77b3c;border-radius:12px;background:#211811;color:#f2d08a;font-size:11px;letter-spacing:.06em}
 .foot{text-align:center;color:#596371;font-size:8px;letter-spacing:.17em;padding-top:12px}
 </style>
 </head>
 <body><div class="app">
 <header><div class="brand">STARK <span>AI</span></div><div class="online">SYSTEM ONLINE</div></header>
 <section class="hero"><div class="core" aria-hidden="true"></div><h1>J.A.R.V.I.S.</h1><div class="subtitle">PERSONAL ASSISTANT INTERFACE</div><div class="status" id="status">DEMO MODE • READY</div></section>
-<section class="chat" id="chat" aria-live="polite">
-<div class="msg jarvis"><span class="who">J.A.R.V.I.S.</span>Interface pronta, senhor. Posso registrar mensagens e demonstrar a experiência. A inteligência conectada ainda precisa de uma integração autorizada.</div>
-</section>
-<div class="note" id="note">Sem API: esta versão é uma demonstração da interface. No iPhone, use o ditado do teclado se o microfone do navegador não estiver disponível.</div>
+<section class="chat" id="chat" aria-live="polite"><div class="msg jarvis"><span class="who">J.A.R.V.I.S.</span>Bem-vindo à versão 3.0, senhor. A interface está pronta. A conexão com uma IA real ainda precisa ser configurada com segurança.</div></section>
 <form class="composer" id="form"><button class="mic" id="mic" type="button" aria-label="Ditado por voz">🎙</button><input id="entry" autocomplete="off" placeholder="Fale ou digite um comando..." aria-label="Mensagem"><button class="send" type="submit" aria-label="Enviar">➤</button></form>
-<footer class="foot">STARK AI • PROTOTYPE 02</footer>
+<div class="note" id="note">Modo demonstração: as respostas abaixo são locais, não são respostas do ChatGPT. Para ditar, use o microfone do teclado ou o botão quando o Safari oferecer suporte.</div>
+<button class="install" id="installHelp" type="button">＋ COMO INSTALAR NA TELA INICIAL</button>
+<footer class="foot">STARK AI • PROTOTYPE 03</footer>
 </div>
 <script>
 const chat=document.getElementById('chat'),entry=document.getElementById('entry'),statusEl=document.getElementById('status'),mic=document.getElementById('mic');
-function add(text,cls){const d=document.createElement('div');d.className='msg '+cls; if(cls==='jarvis'){const w=document.createElement('span');w.className='who';w.textContent='J.A.R.V.I.S.';d.append(w)}d.append(document.createTextNode(text));chat.append(d);chat.scrollTop=chat.scrollHeight}
-function respond(t){const s=t.toLowerCase();let r='Comando recebido, senhor. Esta é a versão de demonstração: ainda não estou conectado a um modelo de inteligência artificial.';if(s.includes('olá')||s.includes('oi'))r='Olá, senhor. Sistemas STARK AI prontos para demonstração.';else if(s.includes('hora'))r='Ainda não tenho acesso ao relógio do sistema nesta versão.';else if(s.includes('quem é você'))r='Sou J.A.R.V.I.S., a interface assistente do projeto STARK AI.';else if(s.includes('ajuda'))r='Posso receber texto e, quando suportado pelo navegador, ditado por voz. A conexão inteligente será adicionada depois.';add(r,'jarvis');if('speechSynthesis'in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(r);u.lang='pt-BR';speechSynthesis.speak(u)}}
+function add(t,c){const d=document.createElement('div');d.className='msg '+c;if(c==='jarvis'){const w=document.createElement('span');w.className='who';w.textContent='J.A.R.V.I.S.';d.append(w)}d.append(document.createTextNode(t));chat.append(d);chat.scrollTop=chat.scrollHeight}
+function respond(t){const s=t.toLowerCase();let r='Comando recebido, senhor. Esta versão demonstra a interface; ainda não estou conectado a um serviço de IA.';if(s.includes('oi')||s.includes('olá'))r='Olá, senhor. Sistemas STARK AI prontos.';else if(s.includes('quem é você'))r='Sou J.A.R.V.I.S., a interface assistente do projeto STARK AI.';else if(s.includes('ajuda'))r='Você pode digitar no campo abaixo ou usar o ditado do teclado do iPhone. A integração inteligente será uma próxima etapa.';add(r,'jarvis');if('speechSynthesis'in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(r);u.lang='pt-BR';speechSynthesis.speak(u)}}
 document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const t=entry.value.trim();if(!t)return;add(t,'you');entry.value='';respond(t)});
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-if(SR){const rec=new SR();rec.lang='pt-BR';rec.interimResults=false;rec.onstart=()=>{mic.classList.add('listening');statusEl.textContent='LISTENING…'};rec.onend=()=>{mic.classList.remove('listening');statusEl.textContent='DEMO MODE • READY'};rec.onresult=e=>{entry.value=e.results[0][0].transcript;document.getElementById('form').requestSubmit()};rec.onerror=()=>{document.getElementById('note').textContent='Não foi possível usar o microfone do navegador. Use o ditado do teclado do iPhone.'};mic.addEventListener('click',()=>{try{rec.start()}catch(e){rec.stop()}})}else{mic.addEventListener('click',()=>{document.getElementById('note').textContent='Ditado do navegador indisponível aqui. Toque no microfone do teclado do iPhone para ditar.';entry.focus()})}
+if(SR){const rec=new SR();rec.lang='pt-BR';rec.interimResults=false;rec.onstart=()=>{mic.classList.add('listening');statusEl.textContent='LISTENING…'};rec.onend=()=>{mic.classList.remove('listening');statusEl.textContent='DEMO MODE • READY'};rec.onresult=e=>{entry.value=e.results[0][0].transcript;document.getElementById('form').requestSubmit()};rec.onerror=()=>{document.getElementById('note').textContent='Microfone indisponível. Use o ditado do teclado do iPhone.'};mic.addEventListener('click',()=>{try{rec.start()}catch(e){rec.stop()}})}else{mic.addEventListener('click',()=>{document.getElementById('note').textContent='Ditado do navegador indisponível. Toque no microfone do teclado do iPhone.';entry.focus()})}
+document.getElementById('installHelp').addEventListener('click',()=>{document.getElementById('note').textContent='No Safari: toque em Compartilhar → role para baixo → Adicionar à Tela de Início → Adicionar.'});
 if('serviceWorker'in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script></body></html>
