@@ -1,0 +1,9 @@
+{
+  "name": "STARK AI — J.A.R.V.I.S.",
+  "short_name": "STARK AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "description": "Interface experimental do assistente STARK AI."
+}
